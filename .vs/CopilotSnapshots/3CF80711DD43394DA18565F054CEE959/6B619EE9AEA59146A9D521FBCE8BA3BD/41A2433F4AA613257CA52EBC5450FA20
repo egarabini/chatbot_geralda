@@ -1,0 +1,29 @@
+﻿using Microsoft.Extensions.Configuration;
+
+var builder = DistributedApplication.CreateBuilder(args);
+
+// Obter a connection string do banco de dados configurada
+var databaseKey = builder.Configuration.GetValue<string>("Database:Target");
+var connectionString = builder.Configuration.GetConnectionString(databaseKey ?? string.Empty)
+    ?? builder.Configuration.GetConnectionString("DefaultConnection")
+    ?? throw new InvalidOperationException("Connection string 'DefaultConnection' não configurada no AppHost.");
+	
+// Adicionar o PostgreSQL como recurso
+var postgres = builder.AddConnectionString("postgres", connectionString);
+
+// Configurar ApiService com referência ao PostgreSQL
+var apiService = builder.AddProject<Projects.Chatbot_Geralda_ApiService>("apiservice")
+    .WithReference(postgres)
+    .WithHttpHealthCheck("/health");
+
+// Configurar WebFrontend
+builder.AddProject<Projects.Chatbot_Geralda_Web>("webfrontend")
+    .WithExternalHttpEndpoints()
+    .WithHttpHealthCheck("/health")
+    .WithReference(apiService)
+    .WaitFor(apiService);
+
+// Configurar WebPortal
+builder.AddProject<Projects.Chatbot_Geralda_WebPortal>("webportal");
+
+builder.Build().Run();

@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <Sdk Name="Aspire.AppHost.Sdk" Version="9.5.0" />
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>afae48a0-137d-47db-8c5a-1043509fd826</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Chatbot.Geralda.ApiService\Chatbot.Geralda.ApiService.csproj" />
+    <ProjectReference Include="..\Chatbot.Geralda.WebPortal\Chatbot.Geralda.WebPortal\Chatbot.Geralda.WebPortal.csproj" />
+    <ProjectReference Include="..\Chatbot.Geralda.Web\Chatbot.Geralda.Web.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.AppHost" Version="9.5.0" />
+  </ItemGroup>
+
+</Project>

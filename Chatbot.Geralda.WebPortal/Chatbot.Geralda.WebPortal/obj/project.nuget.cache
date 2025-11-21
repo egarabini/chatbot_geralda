@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "kpVfR8fq4Ac=",
+  "success": true,
+  "projectFilePath": "C:\\Projetos\\MVP-GERALDA\\Chatbot.Geralda_V1\\ChatBot.Geralda.WebPortal\\ChatBot.Geralda.WebPortal\\Chatbot.Geralda.WebPortal.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\egara\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.0\\microsoft.aspnetcore.app.internal.assets.10.0.0.nupkg.sha512",
+    "C:\\Users\\egara\\.nuget\\packages\\microsoft.aspnetcore.components.webassembly\\10.0.0\\microsoft.aspnetcore.components.webassembly.10.0.0.nupkg.sha512",
+    "C:\\Users\\egara\\.nuget\\packages\\microsoft.aspnetcore.components.webassembly.server\\10.0.0\\microsoft.aspnetcore.components.webassembly.server.10.0.0.nupkg.sha512",
+    "C:\\Users\\egara\\.nuget\\packages\\microsoft.dotnet.hotreload.webassembly.browser\\10.0.100\\microsoft.dotnet.hotreload.webassembly.browser.10.0.100.nupkg.sha512",
+    "C:\\Users\\egara\\.nuget\\packages\\microsoft.jsinterop.webassembly\\10.0.0\\microsoft.jsinterop.webassembly.10.0.0.nupkg.sha512",
+    "C:\\Users\\egara\\.nuget\\packages\\mudblazor\\8.14.0\\mudblazor.8.14.0.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,44 @@
+﻿using Chatbot.Geralda.ApiService.Features;
+using Npgsql;
+
+var builder = WebApplication.CreateBuilder(args);
+
+// Add service defaults & Aspire client integrations.
+builder.AddServiceDefaults();
+
+// Add services to the container.
+builder.Services.AddProblemDetails();
+
+// Registrar NpgsqlDataSource para acesso ao banco de dados
+var connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
+if (!string.IsNullOrEmpty(connectionString))
+{
+    builder.Services.AddNpgsqlDataSource(connectionString);
+}
+
+// Registrar serviços da aplicação
+builder.Services.AddMemoryCache();
+builder.Services.AddScoped<IEstabelecimentoCnesService, EstabelecimentoCnesService>();
+
+// Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
+builder.Services.AddOpenApi();
+
+var app = builder.Build();
+
+// Configure the HTTP request pipeline.
+app.UseExceptionHandler();
+
+if (app.Environment.IsDevelopment())
+{
+    app.MapOpenApi();
+    // Adiciona a UI do Scalar para visualizar a documentação da API
+    app.MapScalarApiReference();
+}
+
+app.MapDefaultEndpoints();
+
+// Mapear endpoints da API
+app.MapEstabelecimentoCnesEndpoints();
+
+app.Run();
+

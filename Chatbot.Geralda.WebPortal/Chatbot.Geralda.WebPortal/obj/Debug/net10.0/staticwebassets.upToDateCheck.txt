@@ -1,0 +1,6 @@
+wwwroot\favicon.ico
+C:\Users\egara\.nuget\packages\microsoft.aspnetcore.app.internal.assets\10.0.0\build\..\_framework\blazor.web.js
+C:\Users\egara\.nuget\packages\microsoft.aspnetcore.app.internal.assets\10.0.0\build\..\_framework\blazor.server.js
+C:\Projetos\MVP-GERALDA\Chatbot.Geralda_V1\ChatBot.Geralda.WebPortal\ChatBot.Geralda.WebPortal\wwwroot\favicon.ico
+C:\Users\egara\.nuget\packages\microsoft.aspnetcore.app.internal.assets\10.0.0\_framework\blazor.web.js
+C:\Users\egara\.nuget\packages\microsoft.aspnetcore.app.internal.assets\10.0.0\_framework\blazor.server.js

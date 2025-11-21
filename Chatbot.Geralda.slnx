@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="Chatbot.Geralda.ApiService/Chatbot.Geralda.ApiService.csproj" />
+  <Project Path="Chatbot.Geralda.AppHost/Chatbot.Geralda.AppHost.csproj" />
+  <Project Path="Chatbot.Geralda.ServiceDefaults/Chatbot.Geralda.ServiceDefaults.csproj" />
+  <Project Path="Chatbot.Geralda.Shared/Chatbot.Geralda.Shared.csproj" Id="80923566-4e37-4afa-9c28-d3764a45771a" />
+  <Project Path="Chatbot.Geralda.Tests/Chatbot.Geralda.Tests.csproj" />
+  <Project Path="Chatbot.Geralda.Web/Chatbot.Geralda.Web.csproj" />
+  <Project Path="ChatBot.Geralda.WebPortal/ChatBot.Geralda.WebPortal.Client/Chatbot.Geralda.WebPortal.Client.csproj" />
+  <Project Path="ChatBot.Geralda.WebPortal/ChatBot.Geralda.WebPortal/Chatbot.Geralda.WebPortal.csproj" />
+</Solution>

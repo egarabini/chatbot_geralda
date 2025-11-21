@@ -1,0 +1,344 @@
+[
+  {
+    "ContainingType": "Chatbot.Geralda.ApiService.Features.EstabelecimentoCnesEndPoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapEstabelecimentoCnesEndpoints\u003Eb__0_0",
+    "RelativePath": "api/cnes/estabelecimento/{cnes}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cnes",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Chatbot.Geralda.Shared.Common.ApiResponse\u00601[[Chatbot.Geralda.ApiService.Features.EstabelecimentoCnesDto, Chatbot.Geralda.ApiService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Chatbot.Geralda.Shared.Common.ApiResponse\u00601[[Chatbot.Geralda.ApiService.Features.EstabelecimentoCnesDto, Chatbot.Geralda.ApiService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 404
+      }
+    ],
+    "Tags": [
+      "CNES Estabelecimentos"
+    ],
+    "EndpointName": "BuscarPorCnesCompleto"
+  },
+  {
+    "ContainingType": "Chatbot.Geralda.ApiService.Features.EstabelecimentoCnesEndPoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapEstabelecimentoCnesEndpoints\u003Eb__0_3",
+    "RelativePath": "api/cnes/estabelecimento/buscar",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "termo",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "limite",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Chatbot.Geralda.Shared.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[Chatbot.Geralda.ApiService.Features.EstabelecimentoCnesListDto, Chatbot.Geralda.ApiService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Chatbot.Geralda.Shared.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[Chatbot.Geralda.ApiService.Features.EstabelecimentoCnesListDto, Chatbot.Geralda.ApiService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 404
+      }
+    ],
+    "Tags": [
+      "CNES Estabelecimentos"
+    ],
+    "EndpointName": "BuscarPorNome"
+  },
+  {
+    "ContainingType": "Chatbot.Geralda.ApiService.Features.EstabelecimentoCnesEndPoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapEstabelecimentoCnesEndpoints\u003Eb__0_4",
+    "RelativePath": "api/cnes/estabelecimento/health",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "CNES Estabelecimentos"
+    ]
+  },
+  {
+    "ContainingType": "Chatbot.Geralda.ApiService.Features.EstabelecimentoCnesEndPoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapEstabelecimentoCnesEndpoints\u003Eb__0_2",
+    "RelativePath": "api/cnes/estabelecimento/municipio/{codigo}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "codigo",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "limite",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Chatbot.Geralda.Shared.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[Chatbot.Geralda.ApiService.Features.EstabelecimentoCnesListDto, Chatbot.Geralda.ApiService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Chatbot.Geralda.Shared.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[Chatbot.Geralda.ApiService.Features.EstabelecimentoCnesListDto, Chatbot.Geralda.ApiService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 404
+      }
+    ],
+    "Tags": [
+      "CNES Estabelecimentos"
+    ],
+    "EndpointName": "BuscarListaPorMunicipio"
+  },
+  {
+    "ContainingType": "Chatbot.Geralda.ApiService.Features.EstabelecimentoCnesEndPoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapEstabelecimentoCnesEndpoints\u003Eb__0_1",
+    "RelativePath": "api/cnes/estabelecimento/simples/{cnes}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cnes",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Chatbot.Geralda.Shared.Common.ApiResponse\u00601[[Chatbot.Geralda.ApiService.Features.EstabelecimentoSimplesDto, Chatbot.Geralda.ApiService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Chatbot.Geralda.Shared.Common.ApiResponse\u00601[[Chatbot.Geralda.ApiService.Features.EstabelecimentoSimplesDto, Chatbot.Geralda.ApiService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 404
+      }
+    ],
+    "Tags": [
+      "CNES Estabelecimentos"
+    ],
+    "EndpointName": "BuscarPorCnesSimples"
+  },
+  {
+    "ContainingType": "Chatbot.Geralda.ApiService.Features.Jornadas.JornadasEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapJornadasEndpoints\u003Eb__0_0",
+    "RelativePath": "api/jornadas/",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Chatbot.Geralda.ApiService.Features.Jornadas.CriarJornadaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Object",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Chatbot.Geralda.Shared.Common.ApiResponse\u00601[[Chatbot.Geralda.ApiService.Features.Jornadas.JornadaDto, Chatbot.Geralda.ApiService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 201
+      },
+      {
+        "Type": "Chatbot.Geralda.Shared.Common.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 400
+      }
+    ],
+    "Tags": [
+      "Jornadas MCP"
+    ],
+    "EndpointName": "CriarJornada"
+  },
+  {
+    "ContainingType": "Chatbot.Geralda.ApiService.Features.Jornadas.JornadasEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapJornadasEndpoints\u003Eb__0_2",
+    "RelativePath": "api/jornadas/",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pagina",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "tamanho",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Chatbot.Geralda.Shared.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[Chatbot.Geralda.ApiService.Features.Jornadas.JornadaDto, Chatbot.Geralda.ApiService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Jornadas MCP"
+    ],
+    "EndpointName": "ListarJornadas"
+  },
+  {
+    "ContainingType": "Chatbot.Geralda.ApiService.Features.Jornadas.JornadasEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapJornadasEndpoints\u003Eb__0_1",
+    "RelativePath": "api/jornadas/{id}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Chatbot.Geralda.Shared.Common.ApiResponse\u00601[[Chatbot.Geralda.ApiService.Features.Jornadas.JornadaDto, Chatbot.Geralda.ApiService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Chatbot.Geralda.Shared.Common.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 404
+      }
+    ],
+    "Tags": [
+      "Jornadas MCP"
+    ],
+    "EndpointName": "BuscarJornadaPorId"
+  },
+  {
+    "ContainingType": "Chatbot.Geralda.ApiService.Features.Jornadas.JornadasEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapJornadasEndpoints\u003Eb__0_4",
+    "RelativePath": "api/jornadas/{jornadaId}/contexto-ativo",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "jornadaId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Chatbot.Geralda.Shared.Common.ApiResponse\u00601[[Chatbot.Geralda.ApiService.Features.Jornadas.ContextoAtivoDto, Chatbot.Geralda.ApiService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Chatbot.Geralda.Shared.Common.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 404
+      }
+    ],
+    "Tags": [
+      "Jornadas MCP"
+    ],
+    "EndpointName": "BuscarContextoAtivo"
+  },
+  {
+    "ContainingType": "Chatbot.Geralda.ApiService.Features.Jornadas.JornadasEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapJornadasEndpoints\u003Eb__0_3",
+    "RelativePath": "api/jornadas/paciente/{pacienteId}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pacienteId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Chatbot.Geralda.Shared.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[Chatbot.Geralda.ApiService.Features.Jornadas.JornadaDto, Chatbot.Geralda.ApiService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Jornadas MCP"
+    ],
+    "EndpointName": "BuscarJornadasPorPaciente"
+  }
+]

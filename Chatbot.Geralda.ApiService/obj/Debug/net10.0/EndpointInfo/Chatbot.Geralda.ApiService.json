@@ -1,0 +1,1141 @@
+{
+  "openapi": "3.1.1",
+  "info": {
+    "title": "Chatbot.Geralda.ApiService | v1",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://localhost:57662"
+    },
+    {
+      "url": "http://localhost:57663"
+    }
+  ],
+  "paths": {
+    "/api/cnes/estabelecimento/{cnes}": {
+      "get": {
+        "tags": [
+          "CNES Estabelecimentos"
+        ],
+        "operationId": "BuscarPorCnesCompleto",
+        "parameters": [
+          {
+            "name": "cnes",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiResponseOfEstabelecimentoCnesDto"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiResponseOfEstabelecimentoCnesDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/cnes/estabelecimento/simples/{cnes}": {
+      "get": {
+        "tags": [
+          "CNES Estabelecimentos"
+        ],
+        "operationId": "BuscarPorCnesSimples",
+        "parameters": [
+          {
+            "name": "cnes",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiResponseOfEstabelecimentoSimplesDto"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiResponseOfEstabelecimentoSimplesDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/cnes/estabelecimento/municipio/{codigo}": {
+      "get": {
+        "tags": [
+          "CNES Estabelecimentos"
+        ],
+        "operationId": "BuscarListaPorMunicipio",
+        "parameters": [
+          {
+            "name": "codigo",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limite",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "pattern": "^-?(?:0|[1-9]\\d*)$",
+              "type": [
+                "integer",
+                "string"
+              ],
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiResponseOfIEnumerableOfEstabelecimentoCnesListDto"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiResponseOfIEnumerableOfEstabelecimentoCnesListDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/cnes/estabelecimento/buscar": {
+      "get": {
+        "tags": [
+          "CNES Estabelecimentos"
+        ],
+        "operationId": "BuscarPorNome",
+        "parameters": [
+          {
+            "name": "termo",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limite",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "pattern": "^-?(?:0|[1-9]\\d*)$",
+              "type": [
+                "integer",
+                "string"
+              ],
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiResponseOfIEnumerableOfEstabelecimentoCnesListDto"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiResponseOfIEnumerableOfEstabelecimentoCnesListDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/cnes/estabelecimento/health": {
+      "get": {
+        "tags": [
+          "CNES Estabelecimentos"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/jornadas": {
+      "post": {
+        "tags": [
+          "Jornadas MCP"
+        ],
+        "operationId": "CriarJornada",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CriarJornadaRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": { }
+              }
+            }
+          },
+          "201": {
+            "description": "Created",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiResponseOfJornadaDto"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiResponseOfObject"
+                }
+              }
+            }
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "Jornadas MCP"
+        ],
+        "operationId": "ListarJornadas",
+        "parameters": [
+          {
+            "name": "pagina",
+            "in": "query",
+            "schema": {
+              "pattern": "^-?(?:0|[1-9]\\d*)$",
+              "type": [
+                "integer",
+                "string"
+              ],
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "tamanho",
+            "in": "query",
+            "schema": {
+              "pattern": "^-?(?:0|[1-9]\\d*)$",
+              "type": [
+                "integer",
+                "string"
+              ],
+              "format": "int32",
+              "default": 20
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiResponseOfIEnumerableOfJornadaDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/jornadas/{id}": {
+      "get": {
+        "tags": [
+          "Jornadas MCP"
+        ],
+        "operationId": "BuscarJornadaPorId",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiResponseOfJornadaDto"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiResponseOfObject"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/jornadas/paciente/{pacienteId}": {
+      "get": {
+        "tags": [
+          "Jornadas MCP"
+        ],
+        "operationId": "BuscarJornadasPorPaciente",
+        "parameters": [
+          {
+            "name": "pacienteId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiResponseOfIEnumerableOfJornadaDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/jornadas/{jornadaId}/contexto-ativo": {
+      "get": {
+        "tags": [
+          "Jornadas MCP"
+        ],
+        "operationId": "BuscarContextoAtivo",
+        "parameters": [
+          {
+            "name": "jornadaId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiResponseOfContextoAtivoDto"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiResponseOfObject"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ApiResponseOfContextoAtivoDto": {
+        "type": "object",
+        "properties": {
+          "sucesso": {
+            "type": "boolean"
+          },
+          "mensagem": {
+            "type": "string"
+          },
+          "dados": {
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "$ref": "#/components/schemas/ContextoAtivoDto"
+              }
+            ]
+          },
+          "erros": {
+            "type": [
+              "null",
+              "array"
+            ],
+            "items": {
+              "type": "string"
+            }
+          },
+          "paginacao": {
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "$ref": "#/components/schemas/PaginationInfo"
+              }
+            ]
+          }
+        }
+      },
+      "ApiResponseOfEstabelecimentoCnesDto": {
+        "type": "object",
+        "properties": {
+          "sucesso": {
+            "type": "boolean"
+          },
+          "mensagem": {
+            "type": "string"
+          },
+          "dados": {
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "$ref": "#/components/schemas/EstabelecimentoCnesDto"
+              }
+            ]
+          },
+          "erros": {
+            "type": [
+              "null",
+              "array"
+            ],
+            "items": {
+              "type": "string"
+            }
+          },
+          "paginacao": {
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "$ref": "#/components/schemas/PaginationInfo"
+              }
+            ]
+          }
+        }
+      },
+      "ApiResponseOfEstabelecimentoSimplesDto": {
+        "type": "object",
+        "properties": {
+          "sucesso": {
+            "type": "boolean"
+          },
+          "mensagem": {
+            "type": "string"
+          },
+          "dados": {
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "$ref": "#/components/schemas/EstabelecimentoSimplesDto"
+              }
+            ]
+          },
+          "erros": {
+            "type": [
+              "null",
+              "array"
+            ],
+            "items": {
+              "type": "string"
+            }
+          },
+          "paginacao": {
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "$ref": "#/components/schemas/PaginationInfo"
+              }
+            ]
+          }
+        }
+      },
+      "ApiResponseOfIEnumerableOfEstabelecimentoCnesListDto": {
+        "type": "object",
+        "properties": {
+          "sucesso": {
+            "type": "boolean"
+          },
+          "mensagem": {
+            "type": "string"
+          },
+          "dados": {
+            "type": [
+              "null",
+              "array"
+            ],
+            "items": {
+              "$ref": "#/components/schemas/EstabelecimentoCnesListDto"
+            }
+          },
+          "erros": {
+            "type": [
+              "null",
+              "array"
+            ],
+            "items": {
+              "type": "string"
+            }
+          },
+          "paginacao": {
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "$ref": "#/components/schemas/PaginationInfo"
+              }
+            ]
+          }
+        }
+      },
+      "ApiResponseOfIEnumerableOfJornadaDto": {
+        "type": "object",
+        "properties": {
+          "sucesso": {
+            "type": "boolean"
+          },
+          "mensagem": {
+            "type": "string"
+          },
+          "dados": {
+            "type": [
+              "null",
+              "array"
+            ],
+            "items": {
+              "$ref": "#/components/schemas/JornadaDto"
+            }
+          },
+          "erros": {
+            "type": [
+              "null",
+              "array"
+            ],
+            "items": {
+              "type": "string"
+            }
+          },
+          "paginacao": {
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "$ref": "#/components/schemas/PaginationInfo"
+              }
+            ]
+          }
+        }
+      },
+      "ApiResponseOfJornadaDto": {
+        "type": "object",
+        "properties": {
+          "sucesso": {
+            "type": "boolean"
+          },
+          "mensagem": {
+            "type": "string"
+          },
+          "dados": {
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "$ref": "#/components/schemas/JornadaDto"
+              }
+            ]
+          },
+          "erros": {
+            "type": [
+              "null",
+              "array"
+            ],
+            "items": {
+              "type": "string"
+            }
+          },
+          "paginacao": {
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "$ref": "#/components/schemas/PaginationInfo"
+              }
+            ]
+          }
+        }
+      },
+      "ApiResponseOfObject": {
+        "type": "object",
+        "properties": {
+          "sucesso": {
+            "type": "boolean"
+          },
+          "mensagem": {
+            "type": "string"
+          },
+          "dados": { },
+          "erros": {
+            "type": [
+              "null",
+              "array"
+            ],
+            "items": {
+              "type": "string"
+            }
+          },
+          "paginacao": {
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "$ref": "#/components/schemas/PaginationInfo"
+              }
+            ]
+          }
+        }
+      },
+      "ContextoAtivoDto": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "jornadaId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "contextoCodigo": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "iniciadoEm": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "concluidoEm": {
+            "type": [
+              "null",
+              "string"
+            ],
+            "format": "date-time"
+          }
+        }
+      },
+      "CriarJornadaRequest": {
+        "required": [
+          "pacienteId",
+          "pacienteNome",
+          "telefoneWhatsapp",
+          "dataAlta"
+        ],
+        "type": "object",
+        "properties": {
+          "pacienteId": {
+            "maxLength": 50,
+            "type": "string"
+          },
+          "pacienteNome": {
+            "maxLength": 200,
+            "type": "string"
+          },
+          "telefoneWhatsapp": {
+            "maxLength": 20,
+            "type": "string"
+          },
+          "dataAlta": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "unidadeOrigem": {
+            "maxLength": 100,
+            "type": [
+              "null",
+              "string"
+            ]
+          }
+        }
+      },
+      "EnderecoCnesDto": {
+        "type": "object",
+        "properties": {
+          "logradouro": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "numero": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "bairro": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "municipio": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "uf": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "cep": {
+            "type": [
+              "null",
+              "string"
+            ]
+          }
+        }
+      },
+      "EstabelecimentoCnesDto": {
+        "type": "object",
+        "properties": {
+          "cnes": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "nomeFantasia": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "nomeFantasiaAbreviado": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "razaoSocial": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "cnpj": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "cnpjMantenedora": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "cpf": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "telefone": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "fax": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "email": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "url": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "endereco": {
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "$ref": "#/components/schemas/EnderecoCnesDto"
+              }
+            ]
+          },
+          "tipoUnidade": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "codigoTipoUnidade": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "tipoEstabelecimento": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "naturezaJuridica": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "atividadePrincipal": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "regiaoSaude": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "microRegiao": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "distritoSanitario": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "turnoAtendimento": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "estabelecimentoSempreAberto": {
+            "type": [
+              "null",
+              "boolean"
+            ]
+          },
+          "tipoGestao": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "tipoAbrangencia": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "conexaoInternet": {
+            "type": [
+              "null",
+              "boolean"
+            ]
+          },
+          "contratoFormalizado": {
+            "type": [
+              "null",
+              "boolean"
+            ]
+          },
+          "coworking": {
+            "type": [
+              "null",
+              "boolean"
+            ]
+          },
+          "latitude": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "longitude": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "dataAtualizacaoGeo": {
+            "type": [
+              "null",
+              "string"
+            ],
+            "format": "date-time"
+          },
+          "dataAtualizacao": {
+            "type": [
+              "null",
+              "string"
+            ],
+            "format": "date-time"
+          },
+          "dataReferencia": {
+            "type": [
+              "null",
+              "string"
+            ]
+          }
+        }
+      },
+      "EstabelecimentoCnesListDto": {
+        "type": "object",
+        "properties": {
+          "cnes": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "nomeFantasia": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "tipoUnidade": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "municipio": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "uf": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "telefone": {
+            "type": [
+              "null",
+              "string"
+            ]
+          }
+        }
+      },
+      "EstabelecimentoSimplesDto": {
+        "type": "object",
+        "properties": {
+          "cnes": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "nomeFantasia": {
+            "type": [
+              "null",
+              "string"
+            ]
+          }
+        }
+      },
+      "JornadaDto": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "pacienteId": {
+            "type": "string"
+          },
+          "pacienteNome": {
+            "type": "string"
+          },
+          "telefoneWhatsapp": {
+            "type": "string"
+          },
+          "dataAlta": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "unidadeOrigem": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "status": {
+            "type": "string"
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "updatedAt": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      },
+      "PaginationInfo": {
+        "required": [
+          "paginaAtual",
+          "itensPorPagina",
+          "totalItens"
+        ],
+        "type": "object",
+        "properties": {
+          "paginaAtual": {
+            "pattern": "^-?(?:0|[1-9]\\d*)$",
+            "type": [
+              "integer",
+              "string"
+            ],
+            "format": "int32"
+          },
+          "itensPorPagina": {
+            "pattern": "^-?(?:0|[1-9]\\d*)$",
+            "type": [
+              "integer",
+              "string"
+            ],
+            "format": "int32"
+          },
+          "totalItens": {
+            "pattern": "^-?(?:0|[1-9]\\d*)$",
+            "type": [
+              "integer",
+              "string"
+            ],
+            "format": "int32"
+          }
+        }
+      }
+    }
+  },
+  "tags": [
+    {
+      "name": "CNES Estabelecimentos"
+    },
+    {
+      "name": "Jornadas MCP"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+C:\Projetos\MVP-GERALDA\Chatbot.Geralda\ChatBot.Geralda.WebPortal\ChatBot.Geralda.WebPortal.Client\obj\Debug\net10.0\staticwebassets.build.json
+C:\Projetos\MVP-GERALDA\Chatbot.Geralda\ChatBot.Geralda.WebPortal\ChatBot.Geralda.WebPortal.Client\obj\Debug\net10.0\staticwebassets.build.json
+C:\Projetos\MVP-GERALDA\Chatbot.Geralda\ChatBot.Geralda.WebPortal\ChatBot.Geralda.WebPortal.Client\obj\Debug\net10.0\staticwebassets.build.json
+C:\Projetos\MVP-GERALDA\Chatbot.Geralda\ChatBot.Geralda.WebPortal\ChatBot.Geralda.WebPortal.Client\obj\Debug\net10.0\staticwebassets.build.json
+C:\Projetos\MVP-GERALDA\Chatbot.Geralda\ChatBot.Geralda.WebPortal\ChatBot.Geralda.WebPortal.Client\obj\Debug\net10.0\staticwebassets.build.json
+C:\Projetos\MVP-GERALDA\Chatbot.Geralda_V1\ChatBot.Geralda.WebPortal\ChatBot.Geralda.WebPortal.Client\obj\Debug\net10.0\staticwebassets.build.json
+C:\Projetos\MVP-GERALDA\Chatbot.Geralda_V1\ChatBot.Geralda.WebPortal\ChatBot.Geralda.WebPortal.Client\obj\Debug\net10.0\staticwebassets.build.json
+C:\Projetos\MVP-GERALDA\Chatbot.Geralda_V1\ChatBot.Geralda.WebPortal\ChatBot.Geralda.WebPortal.Client\obj\Debug\net10.0\staticwebassets.build.json
+C:\Projetos\MVP-GERALDA\Chatbot.Geralda_V1\ChatBot.Geralda.WebPortal\ChatBot.Geralda.WebPortal.Client\obj\Debug\net10.0\staticwebassets.build.json

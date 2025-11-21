@@ -1,0 +1,171 @@
+﻿@page "/"
+@using MudBlazor
+
+<MudContainer MaxWidth="MaxWidth.Large" Class="py-8">
+    <!-- Hero Section -->
+    <MudGrid Class="mb-16">
+        <MudItem xs="12" Class="text-center py-12">
+            <MudIcon Icon="@Icons.Material.Filled.HealthAndSafety" Size="Size.Large" Class="mb-4" Style="color: #1976d2; font-size: 4rem;"></MudIcon>
+            <MudText Typo="Typo.h3" Class="font-weight-bold mb-3" Color="Color.Primary">
+                Portal Saúde Conectada
+            </MudText>
+            <MudText Typo="Typo.subtitle1" Color="Color.Secondary" Class="mb-6">
+                Integração inteligente de dados de saúde para estabelecimentos do Brasil
+            </MudText>
+            <div>
+                <MudButton Variant="Variant.Filled" Color="Color.Primary" Size="Size.Large" Class="mr-4">
+                    Acessar Portal
+                </MudButton>
+                <MudButton Variant="Variant.Outlined" Color="Color.Primary" Size="Size.Large">
+                    Saiba Mais
+                </MudButton>
+            </div>
+        </MudItem>
+    </MudGrid>
+
+    <!-- Features Section -->
+    <MudText Typo="Typo.h4" Class="font-weight-bold mb-8 text-center">Funcionalidades Principais</MudText>
+
+    <MudGrid Class="mb-16">
+        <MudItem xs="12" sm="6" md="4" Class="mb-6">
+            <MudCard Class="h-100 pa-6">
+                <MudCardContent>
+                    <MudIcon Icon="@Icons.Material.Filled.Storage" Size="Size.Medium" Class="mb-3" Style="color: #1976d2; font-size: 2.5rem;"></MudIcon>
+                    <MudText Typo="Typo.h6" Class="font-weight-bold mb-2">Dados CNES</MudText>
+                    <MudText Typo="Typo.body2" Color="Color.Secondary">
+                        Integração completa com o Cadastro Nacional de Estabelecimentos de Saúde
+                    </MudText>
+                </MudCardContent>
+            </MudCard>
+        </MudItem>
+
+        <MudItem xs="12" sm="6" md="4" Class="mb-6">
+            <MudCard Class="h-100 pa-6">
+                <MudCardContent>
+                    <MudIcon Icon="@Icons.Material.Filled.Security" Size="Size.Medium" Class="mb-3" Style="color: #388e3c; font-size: 2.5rem;"></MudIcon>
+                    <MudText Typo="Typo.h6" Class="font-weight-bold mb-2">Segurança</MudText>
+                    <MudText Typo="Typo.body2" Color="Color.Secondary">
+                        Autenticação robusta com Keycloak e controle de acesso baseado em papéis
+                    </MudText>
+                </MudCardContent>
+            </MudCard>
+        </MudItem>
+
+        <MudItem xs="12" sm="6" md="4" Class="mb-6">
+            <MudCard Class="h-100 pa-6">
+                <MudCardContent>
+                    <MudIcon Icon="@Icons.Material.Filled.CloudSync" Size="Size.Medium" Class="mb-3" Style="color: #f57c00; font-size: 2.5rem;"></MudIcon>
+                    <MudText Typo="Typo.h6" Class="font-weight-bold mb-2">Sincronização</MudText>
+                    <MudText Typo="Typo.body2" Color="Color.Secondary">
+                        Sincronização em tempo real de dados entre estabelecimentos de saúde
+                    </MudText>
+                </MudCardContent>
+            </MudCard>
+        </MudItem>
+
+        <MudItem xs="12" sm="6" md="4" Class="mb-6">
+            <MudCard Class="h-100 pa-6">
+                <MudCardContent>
+                    <MudIcon Icon="@Icons.Material.Filled.Analytics" Size="Size.Medium" Class="mb-3" Style="color: #c2185b; font-size: 2.5rem;"></MudIcon>
+                    <MudText Typo="Typo.h6" Class="font-weight-bold mb-2">Análise</MudText>
+                    <MudText Typo="Typo.body2" Color="Color.Secondary">
+                        Dashboards e relatórios detalhados para análise de dados de saúde
+                    </MudText>
+                </MudCardContent>
+            </MudCard>
+        </MudItem>
+
+        <MudItem xs="12" sm="6" md="4" Class="mb-6">
+            <MudCard Class="h-100 pa-6">
+                <MudCardContent>
+                    <MudIcon Icon="@Icons.Material.Filled.IntegrationInstructions" Size="Size.Medium" Class="mb-3" Style="color: #7b1fa2; font-size: 2.5rem;"></MudIcon>
+                    <MudText Typo="Typo.h6" Class="font-weight-bold mb-2">Integração</MudText>
+                    <MudText Typo="Typo.body2" Color="Color.Secondary">
+                        APIs modernas para integração com sistemas existentes
+                    </MudText>
+                </MudCardContent>
+            </MudCard>
+        </MudItem>
+
+        <MudItem xs="12" sm="6" md="4" Class="mb-6">
+            <MudCard Class="h-100 pa-6">
+                <MudCardContent>
+                    <MudIcon Icon="@Icons.Material.Filled.Support" Size="Size.Medium" Class="mb-3" Style="color: #00796b; font-size: 2.5rem;"></MudIcon>
+                    <MudText Typo="Typo.h6" Class="font-weight-bold mb-2">Suporte</MudText>
+                    <MudText Typo="Typo.body2" Color="Color.Secondary">
+                        Equipe dedicada para suporte técnico e manutenção contínua
+                    </MudText>
+                </MudCardContent>
+            </MudCard>
+        </MudItem>
+    </MudGrid>
+
+    <!-- Info Section -->
+    <MudPaper Class="pa-8 mb-8" Elevation="0" Style="background-color: #f5f5f5;">
+        <MudGrid>
+            <MudItem xs="12" md="6" Class="d-flex flex-column justify-center">
+                <MudText Typo="Typo.h5" Class="font-weight-bold mb-4">Sobre o Portal</MudText>
+                <MudText Typo="Typo.body1" Class="mb-3">
+                    O Portal Saúde Conectada é uma solução inovadora desenvolvida para conectar estabelecimentos de saúde brasileiros através da integração de dados do CNES (Cadastro Nacional de Estabelecimentos de Saúde).
+                </MudText>
+                <MudText Typo="Typo.body1" Class="mb-3">
+                    Nossa plataforma oferece uma visão consolidada dos dados de saúde, facilitando a gestão de recursos, melhorando a qualidade do atendimento e promovendo a integração do sistema de saúde nacional.
+                </MudText>
+                <MudText Typo="Typo.body1">
+                    Com tecnologia de ponta e padrões internacionais de segurança, garantimos a confiabilidade e integridade dos dados.
+                </MudText>
+            </MudItem>
+            <MudItem xs="12" md="6" Class="d-flex justify-center align-center">
+                <MudIcon Icon="@Icons.Material.Filled.LocalHospital" Style="font-size: 15rem; color: #1976d2; opacity: 0.1;"></MudIcon>
+            </MudItem>
+        </MudGrid>
+    </MudPaper>
+
+    <!-- Statistics Section -->
+    <MudText Typo="Typo.h5" Class="font-weight-bold mb-6 text-center">Nosso Alcance</MudText>
+
+    <MudGrid Class="mb-16">
+        <MudItem xs="12" sm="6" md="3" Class="text-center">
+            <MudText Typo="Typo.h4" Class="font-weight-bold" Color="Color.Primary">1000+</MudText>
+            <MudText Typo="Typo.body2" Color="Color.Secondary">Estabelecimentos Conectados</MudText>
+        </MudItem>
+        <MudItem xs="12" sm="6" md="3" Class="text-center">
+            <MudText Typo="Typo.h4" Class="font-weight-bold" Color="Color.Success">500M+</MudText>
+            <MudText Typo="Typo.body2" Color="Color.Secondary">Registros de Saúde</MudText>
+        </MudItem>
+        <MudItem xs="12" sm="6" md="3" Class="text-center">
+            <MudText Typo="Typo.h4" Class="font-weight-bold" Color="Color.Warning">27</MudText>
+            <MudText Typo="Typo.body2" Color="Color.Secondary">Estados Cobertos</MudText>
+        </MudItem>
+        <MudItem xs="12" sm="6" md="3" Class="text-center">
+            <MudText Typo="Typo.h4" Class="font-weight-bold" Color="Color.Info">99.9%</MudText>
+            <MudText Typo="Typo.body2" Color="Color.Secondary">Disponibilidade</MudText>
+        </MudItem>
+    </MudGrid>
+
+    <!-- CTA Section -->
+    <MudPaper Class="pa-8 text-center" Style="background: linear-gradient(135deg, #1976d2 0%, #1565c0 100%); color: white;">
+        <MudText Typo="Typo.h5" Class="font-weight-bold mb-4">Pronto para conectar seu estabelecimento?</MudText>
+        <MudText Typo="Typo.body1" Class="mb-6">
+            Junte-se a milhares de estabelecimentos de saúde que já usam o Portal Saúde Conectada
+        </MudText>
+        <MudButton Variant="Variant.Filled" Style="background-color: white; color: #1976d2;" Size="Size.Large" Class="font-weight-bold">
+            Começar Agora
+        </MudButton>
+    </MudPaper>
+</MudContainer>
+
+<style>
+    :deep(.mud-paper) {
+        transition: all 0.3s ease;
+    }
+
+    :deep(.mud-card) {
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    :deep(.mud-card:hover) {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1) !important;
+    }
+</style>

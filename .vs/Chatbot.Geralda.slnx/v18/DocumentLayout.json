@@ -1,0 +1,147 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projetos\\MVP-GERALDA\\Chatbot.Geralda_V1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A79FDF33-BB63-A70B-5A82-92322D10D1AE}|Chatbot.Geralda.ApiService\\Chatbot.Geralda.ApiService.csproj|c:\\projetos\\mvp-geralda\\chatbot.geralda_v1\\chatbot.geralda.apiservice\\features\\jornadas\\jornadaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A79FDF33-BB63-A70B-5A82-92322D10D1AE}|Chatbot.Geralda.ApiService\\Chatbot.Geralda.ApiService.csproj|solutionrelative:chatbot.geralda.apiservice\\features\\jornadas\\jornadaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A79FDF33-BB63-A70B-5A82-92322D10D1AE}|Chatbot.Geralda.ApiService\\Chatbot.Geralda.ApiService.csproj|c:\\projetos\\mvp-geralda\\chatbot.geralda_v1\\chatbot.geralda.apiservice\\features\\jornadas\\jornadasendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A79FDF33-BB63-A70B-5A82-92322D10D1AE}|Chatbot.Geralda.ApiService\\Chatbot.Geralda.ApiService.csproj|solutionrelative:chatbot.geralda.apiservice\\features\\jornadas\\jornadasendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A79FDF33-BB63-A70B-5A82-92322D10D1AE}|Chatbot.Geralda.ApiService\\Chatbot.Geralda.ApiService.csproj|c:\\projetos\\mvp-geralda\\chatbot.geralda_v1\\chatbot.geralda.apiservice\\features\\estabelecimentocnes\\estabelecimentocnesendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A79FDF33-BB63-A70B-5A82-92322D10D1AE}|Chatbot.Geralda.ApiService\\Chatbot.Geralda.ApiService.csproj|solutionrelative:chatbot.geralda.apiservice\\features\\estabelecimentocnes\\estabelecimentocnesendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F7B1870-74DB-D7EC-9B87-31FD93645C87}|ChatBot.Geralda.WebPortal\\ChatBot.Geralda.WebPortal.Client\\Chatbot.Geralda.WebPortal.Client.csproj|c:\\projetos\\mvp-geralda\\chatbot.geralda_v1\\chatbot.geralda.webportal\\chatbot.geralda.webportal.client\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F7B1870-74DB-D7EC-9B87-31FD93645C87}|ChatBot.Geralda.WebPortal\\ChatBot.Geralda.WebPortal.Client\\Chatbot.Geralda.WebPortal.Client.csproj|solutionrelative:chatbot.geralda.webportal\\chatbot.geralda.webportal.client\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A79FDF33-BB63-A70B-5A82-92322D10D1AE}|Chatbot.Geralda.ApiService\\Chatbot.Geralda.ApiService.csproj|c:\\projetos\\mvp-geralda\\chatbot.geralda_v1\\chatbot.geralda.apiservice\\features\\jornadas\\jornadadtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A79FDF33-BB63-A70B-5A82-92322D10D1AE}|Chatbot.Geralda.ApiService\\Chatbot.Geralda.ApiService.csproj|solutionrelative:chatbot.geralda.apiservice\\features\\jornadas\\jornadadtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A79FDF33-BB63-A70B-5A82-92322D10D1AE}|Chatbot.Geralda.ApiService\\Chatbot.Geralda.ApiService.csproj|c:\\projetos\\mvp-geralda\\chatbot.geralda_v1\\chatbot.geralda.apiservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A79FDF33-BB63-A70B-5A82-92322D10D1AE}|Chatbot.Geralda.ApiService\\Chatbot.Geralda.ApiService.csproj|solutionrelative:chatbot.geralda.apiservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A79FDF33-BB63-A70B-5A82-92322D10D1AE}|Chatbot.Geralda.ApiService\\Chatbot.Geralda.ApiService.csproj|c:\\projetos\\mvp-geralda\\chatbot.geralda_v1\\chatbot.geralda.apiservice\\data\\mcpdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A79FDF33-BB63-A70B-5A82-92322D10D1AE}|Chatbot.Geralda.ApiService\\Chatbot.Geralda.ApiService.csproj|solutionrelative:chatbot.geralda.apiservice\\data\\mcpdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Projetos\\MVP-GERALDA\\Chatbot.Geralda_V1\\Chatbot.Geralda.WebPortal\\Chatbot.Geralda.WebPortal.Client\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "Chatbot.Geralda.WebPortal\\Chatbot.Geralda.WebPortal.Client\\Pages\\Home.razor",
+              "ToolTip": "C:\\Projetos\\MVP-GERALDA\\Chatbot.Geralda_V1\\Chatbot.Geralda.WebPortal\\Chatbot.Geralda.WebPortal.Client\\Pages\\Home.razor",
+              "RelativeToolTip": "Chatbot.Geralda.WebPortal\\Chatbot.Geralda.WebPortal.Client\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T09:00:05.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EstabelecimentoCnesEndPoints.cs",
+              "DocumentMoniker": "C:\\Projetos\\MVP-GERALDA\\Chatbot.Geralda_V1\\Chatbot.Geralda.ApiService\\Features\\EstabelecimentoCnes\\EstabelecimentoCnesEndPoints.cs",
+              "RelativeDocumentMoniker": "Chatbot.Geralda.ApiService\\Features\\EstabelecimentoCnes\\EstabelecimentoCnesEndPoints.cs",
+              "ToolTip": "C:\\Projetos\\MVP-GERALDA\\Chatbot.Geralda_V1\\Chatbot.Geralda.ApiService\\Features\\EstabelecimentoCnes\\EstabelecimentoCnesEndPoints.cs",
+              "RelativeToolTip": "Chatbot.Geralda.ApiService\\Features\\EstabelecimentoCnes\\EstabelecimentoCnesEndPoints.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAewAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:56:42.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "JornadasEndpoints.cs",
+              "DocumentMoniker": "C:\\Projetos\\MVP-GERALDA\\Chatbot.Geralda_V1\\Chatbot.Geralda.ApiService\\Features\\Jornadas\\JornadasEndpoints.cs",
+              "RelativeDocumentMoniker": "Chatbot.Geralda.ApiService\\Features\\Jornadas\\JornadasEndpoints.cs",
+              "ToolTip": "C:\\Projetos\\MVP-GERALDA\\Chatbot.Geralda_V1\\Chatbot.Geralda.ApiService\\Features\\Jornadas\\JornadasEndpoints.cs",
+              "RelativeToolTip": "Chatbot.Geralda.ApiService\\Features\\Jornadas\\JornadasEndpoints.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAewAkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T23:33:30.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "JornadaService.cs",
+              "DocumentMoniker": "C:\\Projetos\\MVP-GERALDA\\Chatbot.Geralda_V1\\Chatbot.Geralda.ApiService\\Features\\Jornadas\\JornadaService.cs",
+              "RelativeDocumentMoniker": "Chatbot.Geralda.ApiService\\Features\\Jornadas\\JornadaService.cs",
+              "ToolTip": "C:\\Projetos\\MVP-GERALDA\\Chatbot.Geralda_V1\\Chatbot.Geralda.ApiService\\Features\\Jornadas\\JornadaService.cs",
+              "RelativeToolTip": "Chatbot.Geralda.ApiService\\Features\\Jornadas\\JornadaService.cs",
+              "ViewState": "AgIAACIBAAAAAAAAAAAewAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T23:33:20.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projetos\\MVP-GERALDA\\Chatbot.Geralda_V1\\Chatbot.Geralda.ApiService\\Program.cs",
+              "RelativeDocumentMoniker": "Chatbot.Geralda.ApiService\\Program.cs",
+              "ToolTip": "C:\\Projetos\\MVP-GERALDA\\Chatbot.Geralda_V1\\Chatbot.Geralda.ApiService\\Program.cs",
+              "RelativeToolTip": "Chatbot.Geralda.ApiService\\Program.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T23:33:34.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "JornadaDtos.cs",
+              "DocumentMoniker": "C:\\Projetos\\MVP-GERALDA\\Chatbot.Geralda_V1\\Chatbot.Geralda.ApiService\\Features\\Jornadas\\JornadaDtos.cs",
+              "RelativeDocumentMoniker": "Chatbot.Geralda.ApiService\\Features\\Jornadas\\JornadaDtos.cs",
+              "ToolTip": "C:\\Projetos\\MVP-GERALDA\\Chatbot.Geralda_V1\\Chatbot.Geralda.ApiService\\Features\\Jornadas\\JornadaDtos.cs",
+              "RelativeToolTip": "Chatbot.Geralda.ApiService\\Features\\Jornadas\\JornadaDtos.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAIA7wC4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T23:32:57.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "McpDbContext.cs",
+              "DocumentMoniker": "C:\\Projetos\\MVP-GERALDA\\Chatbot.Geralda_V1\\Chatbot.Geralda.ApiService\\Data\\McpDbContext.cs",
+              "RelativeDocumentMoniker": "Chatbot.Geralda.ApiService\\Data\\McpDbContext.cs",
+              "ToolTip": "C:\\Projetos\\MVP-GERALDA\\Chatbot.Geralda_V1\\Chatbot.Geralda.ApiService\\Data\\McpDbContext.cs",
+              "RelativeToolTip": "Chatbot.Geralda.ApiService\\Data\\McpDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T23:36:06.689Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+wwwroot\appsettings.Development.json
+wwwroot\appsettings.json
+C:\Projetos\MVP-GERALDA\Chatbot.Geralda_V1\ChatBot.Geralda.WebPortal\ChatBot.Geralda.WebPortal.Client\wwwroot\appsettings.Development.json
+C:\Projetos\MVP-GERALDA\Chatbot.Geralda_V1\ChatBot.Geralda.WebPortal\ChatBot.Geralda.WebPortal.Client\wwwroot\appsettings.json

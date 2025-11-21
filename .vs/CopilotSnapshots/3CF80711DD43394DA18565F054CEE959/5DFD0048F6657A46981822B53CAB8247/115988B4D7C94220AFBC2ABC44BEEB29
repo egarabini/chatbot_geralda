@@ -1,0 +1,25 @@
+﻿using Microsoft.Extensions.Configuration;
+
+var builder = DistributedApplication.CreateBuilder(args);
+var databaseKey = builder.Configuration.GetValue<string>("Database:Target");
+var connectionString = builder.Configuration.GetConnectionString(databaseKey ?? string.Empty)
+    ?? builder.Configuration.GetConnectionString("DefaultConnection")
+    ?? throw new InvalidOperationException("Connection string 'DefaultConnection' não configurada no AppHost.");
+
+const string defaultConnectionEnv = "ConnectionStrings__DefaultConnection";
+
+// Definir ambiente global - pode ser configurado via appsettings ou variável de ambiente
+var applicationEnvironment = builder.Configuration.GetValue<string>("Application:Environment") ?? "Development";
+const string aspNetCoreEnvironment = "ASPNETCORE_ENVIRONMENT";
+var apiService = builder.AddProject<Projects.Chatbot_Geralda_ApiService>("apiservice")
+    .WithHttpHealthCheck("/health");
+
+builder.AddProject<Projects.Chatbot_Geralda_Web>("webfrontend")
+    .WithExternalHttpEndpoints()
+    .WithHttpHealthCheck("/health")
+    .WithReference(apiService)
+    .WaitFor(apiService);
+
+builder.AddProject<Projects.Chatbot_Geralda_WebPortal>("webportal");
+
+builder.Build().Run();

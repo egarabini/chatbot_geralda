@@ -1,0 +1,105 @@
+﻿using Chatbot.Geralda.Shared.Common;
+using Microsoft.AspNetCore.Mvc;
+
+namespace Chatbot.Geralda.ApiService.Features;
+
+public static class EstabelecimentoCnesEndPoints
+{
+    public static RouteGroupBuilder MapEstabelecimentoCnesEndpoints(this IEndpointRouteBuilder app)
+    {
+        var group = app.MapGroup("/api/cnes/estabelecimento")
+                       .WithTags("CNES Estabelecimentos");
+
+        group.MapGet("/{cnes}", async (string cnes, IEstabelecimentoCnesService service) =>
+        {
+            var result = await service.BuscarPorCnesAsync(cnes);
+            if (result.IsSuccess)
+                return Results.Ok(result.Value);
+            
+            // Retorna ApiResponse com sucesso=false e status 404
+            var errorResponse = new ApiResponse<EstabelecimentoCnesDto>(
+                false, 
+                result.Errors.FirstOrDefault()?.Message ?? "Erro ao buscar estabelecimento", 
+                null);
+            return Results.NotFound(errorResponse);
+        })
+        .WithName("BuscarPorCnesCompleto")
+        .Produces<ApiResponse<EstabelecimentoCnesDto>>(StatusCodes.Status200OK)
+        .Produces<ApiResponse<EstabelecimentoCnesDto>>(StatusCodes.Status404NotFound);
+
+        group.MapGet("/simples/{cnes}", async (string cnes, IEstabelecimentoCnesService service) =>
+        {
+            var result = await service.BuscarPorCnesSimplesAsync(cnes);
+            if (result.IsSuccess)
+                return Results.Ok(result.Value);
+            
+            // Retorna ApiResponse com sucesso=false e status 404
+            var errorResponse = new ApiResponse<EstabelecimentoSimplesDto>(
+                false, 
+                result.Errors.FirstOrDefault()?.Message ?? "Erro ao buscar estabelecimento", 
+                null);
+            return Results.NotFound(errorResponse);
+        })
+       .WithName("BuscarPorCnesSimples")
+        .Produces<ApiResponse<EstabelecimentoSimplesDto>>(StatusCodes.Status200OK)
+        .Produces<ApiResponse<EstabelecimentoSimplesDto>>(StatusCodes.Status404NotFound);
+
+        // Buscar Lista por município
+        group.MapGet("/municipio/{codigo}", async (
+            string codigo, 
+            [FromQuery] int limite,
+            IEstabelecimentoCnesService service) =>
+        {
+            var result = await service.BuscarPorMunicipioAsync(codigo, limite);
+            if (result.IsSuccess)
+                return Results.Ok(result.Value);
+            
+            // Retorna ApiResponse com sucesso=false e status 404
+            var errorResponse = new ApiResponse<IEnumerable<EstabelecimentoCnesListDto>>(
+                false, 
+                result.Errors.FirstOrDefault()?.Message ?? "Erro ao buscar estabelecimentos", 
+                null);
+            return Results.NotFound(errorResponse);
+        })
+        .WithName("BuscarListaPorMunicipio")
+        .Produces<ApiResponse<IEnumerable<EstabelecimentoCnesListDto>>>(StatusCodes.Status200OK)
+        .Produces<ApiResponse<IEnumerable<EstabelecimentoCnesListDto>>>(StatusCodes.Status404NotFound);
+
+        // Buscar por nome
+        group.MapGet("/buscar", async (
+            [FromQuery] string termo,
+            [FromQuery] int limite,
+            IEstabelecimentoCnesService service) =>
+        {
+            if (string.IsNullOrWhiteSpace(termo) || termo.Length < 3)
+                return Results.BadRequest("Termo de busca deve ter no mínimo 3 caracteres");
+            
+            var result = await service.BuscarPorNomeAsync(termo, limite);
+            if (result.IsSuccess)
+                return Results.Ok(result.Value);
+            
+            // Retorna ApiResponse com sucesso=false e status 404
+            var errorResponse = new ApiResponse<IEnumerable<EstabelecimentoCnesListDto>>(
+                false, 
+                result.Errors.FirstOrDefault()?.Message ?? "Erro ao buscar estabelecimentos", 
+                null);
+            return Results.NotFound(errorResponse);
+        })
+        .WithName("BuscarPorNome")
+        .Produces<ApiResponse<IEnumerable<EstabelecimentoCnesListDto>>>(StatusCodes.Status200OK)
+        .Produces<ApiResponse<IEnumerable<EstabelecimentoCnesListDto>>>(StatusCodes.Status404NotFound);
+
+        // Health check (verificar se arquivo existe)
+        group.MapGet("/health", (IConfiguration config) =>
+        {
+            var arquivo = config["CNES:ArquivoEstabelecimentos"];
+            var existe = File.Exists(arquivo);
+
+            return existe
+                ? Results.Ok(new { status = "healthy", arquivo, dataReferencia = config["CNES:DataReferencia"] })
+                : Results.Problem("Arquivo CNES não encontrado");
+        });
+
+        return group;
+    }
+}
